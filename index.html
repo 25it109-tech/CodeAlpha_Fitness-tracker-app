@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🏋️ Fitness Tracker</h1>
+
+    <section class="log">
+      <h2>Log Workout</h2>
+      <input type="text" id="workoutType" placeholder="Workout Type (e.g. Running)" />
+      <input type="number" id="duration" placeholder="Duration (minutes)" />
+      <input type="number" id="calories" placeholder="Calories Burned" />
+      <button id="logBtn">Log Workout</button>
+    </section>
+
+    <section class="goal">
+      <h2>Set Weekly Goal</h2>
+      <input type="number" id="goalCalories" placeholder="Target Calories" />
+      <button id="setGoalBtn">Set Goal</button>
+    </section>
+
+    <section class="bmi">
+      <h2>BMI Calculator</h2>
+      <input type="number" id="weight" placeholder="Weight (kg)" />
+      <input type="number" id="height" placeholder="Height (cm)" />
+      <button id="calcBMI">Calculate BMI</button>
+      <p id="bmiResult"></p>
+    </section>
+
+    <section class="summary">
+      <h2>Progress Summary</h2>
+      <ul id="workoutList"></ul>
+      <p id="totalCalories"></p>
+      <p id="goalStatus"></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
